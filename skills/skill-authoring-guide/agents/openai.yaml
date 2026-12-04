@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill 编写与维护指南"
+  short_description: "将流程和知识整理为可移植的 Skill，覆盖编写、评审、测试与维护"
+  default_prompt: "使用 $skill-authoring-guide，把这套流程整理成可复用的 Skill，并检查触发条件、执行步骤和验收方式。"
