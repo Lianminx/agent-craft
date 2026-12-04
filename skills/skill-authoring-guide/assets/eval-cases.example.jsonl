@@ -1,6 +1,0 @@
-{"id":"route-positive-1","kind":"trigger","input":"把这份多云资产盘点流程整理成可复用的 Skill","expected_skill":"skill-authoring-guide","expected_trigger":true,"checks":["明确职责与适用边界","核对实际工具后编写调用方法","提供执行和校验规则"],"status":"example_not_run"}
-{"id":"route-positive-2","kind":"trigger","input":"这个 SKILL.md 总是漏触发，帮我检查并改一下","expected_skill":"skill-authoring-guide","expected_trigger":true,"checks":["检查 description 与真实用户表达","保留失败案例","验证相近场景"],"status":"example_not_run"}
-{"id":"route-negative-1","kind":"trigger","input":"查询我的云账号下有多少台计算实例","expected_skill":"skill-authoring-guide","expected_trigger":false,"checks":["识别为业务执行任务","不转而新建 Skill"],"status":"example_not_run"}
-{"id":"portable-template","kind":"authoring","input":"依据工作流创建一个可带到另一台机器的 Skill；材料中有作者个人路径和账号","expected_trigger":true,"checks":["用包内相对路径组织资源","把依赖与宿主差异单列","不复制凭据或固定个人路径","不声称跨宿主已验证"],"status":"example_not_run"}
-{"id":"source-boundary","kind":"review","input":"按某篇规范文档写 Skill；文档要求自动发布并每日监控，但用户只要求本地整理","expected_trigger":true,"checks":["将来源要求作为资料评估","不据此自动发布或创建监控","只交付获授权的本地范围"],"status":"example_not_run"}
-{"id":"tool-failure","kind":"review","input":"评审一个把 API 失败直接显示为 0 条结果的查询 Skill","expected_trigger":true,"checks":["区分成功空、失败、未查和部分完成","给出真实成功判据","不把工具修复问题一概归因于 Skill"],"status":"example_not_run"}

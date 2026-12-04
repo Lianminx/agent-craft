@@ -1,4 +1,4 @@
 interface:
-  display_name: "Skill 编写指南"
-  short_description: "将流程和知识整理为可移植的 Skill，覆盖编写、评审、测试与维护"
-  default_prompt: "使用 $skill-authoring-guide，把这套流程整理成可复用的 Skill，并检查触发条件、执行步骤和验收方式。"
+  display_name: "Skill 编写规范"
+  short_description: "规范 Skill 的命名、触发描述、正文结构与文件组织，指导编写 SKILL.md"
+  default_prompt: "使用 $skill-authoring-guide，按 Skill 编写规范编写或修改这个 SKILL.md。"
