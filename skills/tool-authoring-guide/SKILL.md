@@ -3,7 +3,7 @@ name: tool-authoring-guide
 description: 设计、实现或评审供 Agent 调用的 Tool／MCP 工具，优化工具描述、InputSchema、服务端校验、执行可靠性、返回结果和场景评测。Use when 用户要求新增 Agent 工具、把 API 适配成模型可用能力，或排查工具误选、参数错误、失败难恢复等设计问题。仅调用现有工具、普通业务 API 开发或编写 SKILL.md 时不单独触发。
 ---
 
-# Agent Tool 设计与实现指南
+# Tool 设计指南
 
 把 Tool 当作 Agent 的交互接口来设计：模型能选对能力、构造参数、理解结果，并在失败后知道可行的下一步。不要只把后端 API 原样暴露，也不要用长 Prompt 掩盖契约和实现缺陷。
 

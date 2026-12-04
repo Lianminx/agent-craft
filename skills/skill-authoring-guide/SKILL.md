@@ -3,7 +3,7 @@ name: skill-authoring-guide
 description: 将可复用流程、业务知识或真实执行经验整理为 Agent Skill，指导 SKILL.md 编写、触发条件设计、目录拆分、质量评审和证据驱动的维护。Use when 用户要求编写、优化、评审 Skill／技能文件，或把文档和工作流沉淀为可移植的技能包。普通业务任务执行、仅调用现有 Skill 或与 Agent Skills 无关的问题不触发。
 ---
 
-# Skill 编写与维护指南
+# Skill 编写指南
 
 把经验变成 Agent 能正确选择、执行和校验的技能包。Skill 说明“如何做”；Tool 提供执行能力；Reference 保存按需读取的专业知识。
 

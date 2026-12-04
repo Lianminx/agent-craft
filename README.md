@@ -1,4 +1,4 @@
-# Agent Authoring Skills
+# Agent 工坊 · Agent Craft
 
 面向 Agent Skill 编写与 Tool 设计的两套可复用指导。以中文编写，采用标准 `SKILL.md` 与包内相对路径；包含模板、按需参考资料和评审清单。
 
@@ -16,7 +16,7 @@
 下载仓库，或克隆：
 
 ```sh
-git clone https://github.com/Lianminx/agent-authoring-skills.git
+git clone https://github.com/Lianminx/agent-craft.git
 ```
 
 把 `skills/` 下需要的完整子目录复制到目标宿主的技能目录，保留包内结构。Codex 的个人目录为 `$CODEX_HOME/skills`，未设置时为 `~/.codex/skills`。例如：

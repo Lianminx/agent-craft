@@ -1,4 +1,4 @@
 interface:
-  display_name: "Agent Tool 设计与实现指南"
+  display_name: "Tool 设计指南"
   short_description: "设计和评审 Agent 工具，覆盖描述、Schema、执行可靠性、结果与评测"
   default_prompt: "使用 $tool-authoring-guide，设计或评审这个 Agent Tool，检查描述、参数契约、错误恢复、返回结果和验证方案。"
